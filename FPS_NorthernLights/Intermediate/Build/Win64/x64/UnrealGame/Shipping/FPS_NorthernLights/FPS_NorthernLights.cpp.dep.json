@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\main\\unreal projects\\fps_northernlights\\intermediate\\source\\fps_northernlights.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\main\\unreal projects\\fps_northernlights\\intermediate\\build\\win64\\x64\\fps_northernlights\\shipping\\core\\sharedpch.core.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\main\\unreal projects\\fps_northernlights\\intermediate\\build\\win64\\x64\\unrealgame\\shipping\\fps_northernlights\\definitions.fps_northernlights.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

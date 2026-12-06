@@ -1,0 +1,14 @@
+"D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Source/FPS_NorthernLights.cpp"
+@"D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Build/Win64/x64/UnrealGame/Shipping/FPS_NorthernLights/FPS_NorthernLights.Shared.rsp"
+/FI"D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Build/Win64/x64/FPS_NorthernLights/Shipping/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h"
+/FI"D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Build/Win64/x64/UnrealGame/Shipping/FPS_NorthernLights/Definitions.FPS_NorthernLights.h"
+/Yu"D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Build/Win64/x64/FPS_NorthernLights/Shipping/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h"
+/Fp"D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Build/Win64/x64/FPS_NorthernLights/Shipping/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h.pch"
+/Fo"D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Build/Win64/x64/UnrealGame/Shipping/FPS_NorthernLights/FPS_NorthernLights.cpp.obj"
+/experimental:log "D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Build/Win64/x64/UnrealGame/Shipping/FPS_NorthernLights/FPS_NorthernLights.cpp.sarif"
+/sourceDependencies "D:/Main/Unreal Projects/FPS_NorthernLights/Intermediate/Build/Win64/x64/UnrealGame/Shipping/FPS_NorthernLights/FPS_NorthernLights.cpp.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054
