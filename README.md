@@ -1,6 +1,7 @@
 # False Awake
 
 It's a small FPS I got a idea for and is in developement progress
+
 Update : The plan for FPS has changed , it will be a TPS now , the original FPS porotype files have been saved in a separate branch
 
 ## About the Project
@@ -16,16 +17,20 @@ for Unreal Engine 5.
 
 ### Current Features
 - Player Movement(using GASP from Epic Games themselves)
+- Weapon Pick Up System
+- Dual Weild Pick up system for SMG(s)
 *(This list will be updated as I learn more and progress)*
 
 ## Development Goals
 
-- Create animations for the TPS
+- Implement different animations based on gun equipped
 - Add basic combat mechanics
 
 ## Screenshots(Of current progress)
 
-None Yet(Will upload them as progress is made)
+![Uploading Screenshot 2026-12-11 234636.png…]()
+![Uploading Screenshot 2026-12-11 234657.png…]()
+<img width="1371" height="982" alt="Screenshot 2026-12-11 234723" src="https://github.com/user-attachments/assets/e1f89d9b-614b-406f-a27b-5c71624be0a2" />
 
 ## Controls
 
@@ -36,7 +41,7 @@ None Yet(Will upload them as progress is made)
 
 ## Credits
 
-Developed by Aarav Tomar, me , and me alone , except for some free assets I used from Fab by Epic themselves(Thank you Epic)
+Developed by Aarav Tomar, me , using Game Animation Sample Project(By Epic games) as a starting base and some packs I will mention here for crediting soon
 ---
 
 *This project is a work in progress. Development and documentation are ongoing.*
