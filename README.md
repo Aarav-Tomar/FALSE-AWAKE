@@ -42,6 +42,6 @@ for Unreal Engine 5.
 
 ## Credits
 
-Developed my Aarav Tomar, me , using Epic Game's Game Animation Sample Project as a starting base and some free Fab packs I will be mentioning here for credits soon
+Developed by Aarav Tomar, me , using Epic Game's Game Animation Sample Project as a starting base and some free Fab packs I will be mentioning here for credits soon
 
 *This project is a work in progress. Development and documentation are ongoing.*
