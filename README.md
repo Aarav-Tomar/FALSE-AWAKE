@@ -1,43 +1,47 @@
 # False Awake
 
-The plan for FPS has changed , it will be a TPS now , the original FPS prototype files have been saved in a separate branch
+FALSE AWAKE is a Third Person Shooter that is part of my learning journey for Unreal Engine 5. It is....a over ambitious project for someone like me just starting out , however , I am committed to do it and have divided the developement into five stages.
 
 ## About the Project
 
-The TPS is about a character waking up in a dream.....or does it? This project is also part of my learning journey
-for Unreal Engine 5.
+The TPS is about a character waking up in a dream.....or does it? The world is twisted , you don't want to get hurt , but you need to kill and you will.
+
+This project is also part of my learning journey for Unreal Engine 5.
 
 ## Development
 
 **Engine :** Unreal Engine 5  
 **Language :** Blueprint   
 **Project Type :** TPS Shooter/Action/Adventure
+**Current Stage :** Stage-I (Combat/Mechanics)
 
 ### Current Features
 - Player Movement(using GASP from Epic Games themselves)
 - Weapon Pick Up System
 - Dual Wield Pick up system for SMG(s)
 - Different Categories of weapons (Handgun , AR , Shotgun , SMG(s) , Sniper)
+- Aiming for Handgun
 *(This list will be updated as I learn more and progress)*
 
 ## Development Goals
 
-- Implement different animations based on gun equipped(done for one gun(AR))
+- Implement different animations based on gun equipped(for all guns)
 - Add basic combat mechanics
 
 ## Screenshots(Of current progress)
 
-<img width="1370" height="990" alt="Screenshot 2026-12-11 234636" src="https://github.com/user-attachments/assets/33d8518a-2821-4026-bcf1-14ac49fdcdd4" />
-<img width="1367" height="983" alt="Screenshot 2026-12-11 234657" src="https://github.com/user-attachments/assets/531e5a54-39e3-4643-ac35-cfc227209f6c" />
-<img width="1371" height="982" alt="Screenshot 2026-12-11 234723" src="https://github.com/user-attachments/assets/e1f89d9b-614b-406f-a27b-5c71624be0a2" />
+<img width="1105" height="416" alt="image" src="https://github.com/user-attachments/assets/e02270bc-8473-4e4a-b126-7a95c7431667" />
+<img width="1370" height="322" alt="image" src="https://github.com/user-attachments/assets/6724581a-bc9d-49aa-aad4-63aeb7598472" />
+<img width="1372" height="432" alt="image" src="https://github.com/user-attachments/assets/e2622792-2695-4c16-ab39-5b5e1183421f" />
+
+
 
 ## Controls
 
 1. WSAD for movement(duh)
 2. Mouse for looking
 3. F to pick up weapons/Drop them
-4. LMB for shooting
-5. RMB for ADS
+4. RMB for Aiming
 
 ## Credits
 
