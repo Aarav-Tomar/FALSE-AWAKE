@@ -2,11 +2,11 @@
 
 It's a small FPS I got a idea for and is in developement progress
 
-Update : The plan for FPS has changed , it will be a TPS now , the original FPS porotype files have been saved in a separate branch
+Update : The plan for FPS has changed , it will be a TPS now , the original FPS prototype files have been saved in a separate branch
 
 ## About the Project
 
-The TPS is about a character waking up in a dream.....do you? This project is also part of my learning journey
+The TPS is about a character waking up in a dream.....or does it? This project is also part of my learning journey
 for Unreal Engine 5.
 
 ## Development
@@ -18,7 +18,7 @@ for Unreal Engine 5.
 ### Current Features
 - Player Movement(using GASP from Epic Games themselves)
 - Weapon Pick Up System
-- Dual Weild Pick up system for SMG(s)
+- Dual Wield Pick up system for SMG(s)
 *(This list will be updated as I learn more and progress)*
 
 ## Development Goals
@@ -36,12 +36,12 @@ for Unreal Engine 5.
 
 1. WSAD for movement(duh)
 2. Mouse for looking
-3. LMB for shooting
-4. RMB for ADS
+3. F to pick up weapons/Drop them
+4. LMB for shooting
+5. RMB for ADS
 
 ## Credits
 
-Developed by Aarav Tomar, me , using Game Animation Sample Project(By Epic games) as a starting base and some packs I will mention here for crediting soon
----
+Developed my Aarav Tomar, me , using Epic Game's Game Animation Sample Project as a starting base and some free Fab packs I will be mentioning here for credits soon
 
 *This project is a work in progress. Development and documentation are ongoing.*
