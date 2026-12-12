@@ -1,8 +1,6 @@
 # False Awake
 
-It's a small FPS I got a idea for and is in developement progress
-
-Update : The plan for FPS has changed , it will be a TPS now , the original FPS prototype files have been saved in a separate branch
+The plan for FPS has changed , it will be a TPS now , the original FPS prototype files have been saved in a separate branch
 
 ## About the Project
 
@@ -19,11 +17,12 @@ for Unreal Engine 5.
 - Player Movement(using GASP from Epic Games themselves)
 - Weapon Pick Up System
 - Dual Wield Pick up system for SMG(s)
+- Different Categories of weapons (Handgun , AR , Shotgun , SMG(s) , Sniper)
 *(This list will be updated as I learn more and progress)*
 
 ## Development Goals
 
-- Implement different animations based on gun equipped
+- Implement different animations based on gun equipped(done for one gun(AR))
 - Add basic combat mechanics
 
 ## Screenshots(Of current progress)
