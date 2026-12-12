@@ -1,6 +1,6 @@
 # False Awake
 
-FALSE AWAKE is a Third Person Shooter that is part of my learning journey for Unreal Engine 5. It is....a over ambitious project for someone like me just starting out , however , I am committed to do it and have divided the developement into five stages.
+FALSE AWAKE is a Third Person Shooter that is part of my learning journey for Unreal Engine 5. It is....a over ambitious project for someone like me just starting out , however , I am committed to do it and have divided the development into five stages.
 
 ## About the Project
 
@@ -31,9 +31,13 @@ This project is also part of my learning journey for Unreal Engine 5.
 ## Screenshots(Of current progress)
 
 <img width="1105" height="416" alt="image" src="https://github.com/user-attachments/assets/e02270bc-8473-4e4a-b126-7a95c7431667" />
+*(Added Weapons)*
 <img width="1371" height="502" alt="Screenshot 2026-12-12 194235" src="https://github.com/user-attachments/assets/9a90120b-3ea3-4668-9651-34ac2fa10967" />
+*(SMG Dual Wield)*
 <img width="1370" height="322" alt="image" src="https://github.com/user-attachments/assets/6724581a-bc9d-49aa-aad4-63aeb7598472" />
+*(Pistol Hold)*
 <img width="1372" height="432" alt="image" src="https://github.com/user-attachments/assets/e2622792-2695-4c16-ab39-5b5e1183421f" />
+*(Pistol Aim)*
 
 ## Controls
 
