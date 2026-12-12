@@ -31,13 +31,13 @@ This project is also part of my learning journey for Unreal Engine 5.
 ## Screenshots(Of current progress)
 
 <img width="1105" height="416" alt="image" src="https://github.com/user-attachments/assets/e02270bc-8473-4e4a-b126-7a95c7431667" />
-*(Added Weapons)*
+*Added Weapons*
 <img width="1371" height="502" alt="Screenshot 2026-12-12 194235" src="https://github.com/user-attachments/assets/9a90120b-3ea3-4668-9651-34ac2fa10967" />
-*(SMG Dual Wield)*
+*SMG Dual Wield*
 <img width="1370" height="322" alt="image" src="https://github.com/user-attachments/assets/6724581a-bc9d-49aa-aad4-63aeb7598472" />
-*(Pistol Hold)*
+*Pistol Hold*
 <img width="1372" height="432" alt="image" src="https://github.com/user-attachments/assets/e2622792-2695-4c16-ab39-5b5e1183421f" />
-*(Pistol Aim)*
+*Pistol Aim*
 
 ## Controls
 
