@@ -21,6 +21,8 @@ This project is also part of my learning journey for Unreal Engine 5.
 - Dual Wield Pick up system for SMG(s)
 - Different Categories of weapons (Handgun , AR , Shotgun , SMG(s) , Sniper)
 - Aiming for Handgun
+- Shooting for Handgun and Automatic Rifle
+- Dynamic shooting sound for both guns as mentioned above(By dynamic , I mean there are different sounds for shooting that are chosen)
 *(This list will be updated as I learn more and progress)*
 
 ## Development Goals
@@ -45,6 +47,7 @@ This project is also part of my learning journey for Unreal Engine 5.
 2. Mouse for looking
 3. F to pick up weapons/Drop them
 4. RMB for Aiming
+5. LMB for shooting
 
 ## Credits
 
