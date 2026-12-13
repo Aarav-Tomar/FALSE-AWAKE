@@ -1,0 +1,133 @@
+# Bodycam Kit — True First Person for the Game Animation Sample
+
+A drop-in body camera for projects based on Epic's **Game Animation Sample Project (GASP)**.
+Enable the plugin, press Play, press **F**: the third person character becomes a true first person bodycam view —
+no Blueprint edits, no UI, no extra assets to wire up.
+
+Engine: Unreal Engine 5.8 · Platform: Win64 · Type: code plugin (C++ source included, no Blueprint knowledge needed)
+
+## What it does
+
+- **True first person** — the camera sits on the head bone of the full body. You see your own arms, legs and shadow,
+  and every animation (steps, landings, vaults, turn in place) moves the view.
+- **View solver** — an AnimGraph node (*Bodycam Kit First Person View*) turns spine, neck and head toward the aim,
+  so the mouse still steers precisely while the camera is locked to the head.
+- **Bodycam look** — wide FOV, Panini fisheye, lens post process (edge blur, vignette, colour fringe, lens slide),
+  chromatic aberration, bloom, film grain, motion blur off. Toggle it to get a plain first person view.
+- **Procedural motion** — look lag with overshoot, turn roll, step bob, breathing, hand-held jitter, landing dip,
+  and `AddJolt` for hits, shots and explosions.
+- **Flashlight** that follows the view with a little lag, and **hold-to-zoom**.
+- **Traversal friendly** — while a montage plays (vault, mantle, climb) or the pawn ragdolls, the animation owns the
+  camera; afterwards the aim continues from where the head looked.
+- Works with **Character (CMC)** and **Mover** pawns, and with both a plain Camera Component and the Gameplay
+  Cameras system, because everything is applied through a camera modifier.
+
+## Quick start (GASP)
+
+1. Copy the `BodycamKit` folder into `YourProject/Plugins/` (or install it to the engine from Fab).
+2. Open the project and enable **Bodycam Kit** in *Edit > Plugins* if it is not enabled; restart the editor.
+   The plugin needs the engine's **Mover** plugin, which GASP already has enabled.
+3. On the first editor start the plugin creates two assets in `/Game/BodycamKit/`:
+   - `M_BodycamKit_Lens` — the lens post process material
+   - `ABP_BodycamKit_FirstPerson` — the post process Anim Blueprint with the view solver, built for the GASP mannequin
+4. Press Play.
+
+| Key | Action |
+| --- | --- |
+| **F** | third person / first person |
+| **B** | bodycam look on/off (plain first person when off) |
+| **T** | flashlight |
+| **Y** (hold) | zoom |
+
+## How it fits together
+
+| Piece | Role |
+| --- | --- |
+| `UBodycamKitComponent` | The bodycam. Lives on the player pawn; owns all settings (keys, lens, motion, flashlight). |
+| `UBodycamKitSubsystem` | Adds the component to every locally controlled pawn at runtime (auto attach). |
+| `Bodycam Kit First Person View` (AnimGraph node) | Turns spine/neck/head toward the aim in first person. |
+| `ABP_BodycamKit_FirstPerson` (generated) | Post process Anim Blueprint: input pose → view solver → the mesh's own post process. |
+| `M_BodycamKit_Lens` (generated) | Lens post process material. |
+| *Project Settings > Plugins > Bodycam Kit* | Auto attach, component class, asset paths, asset builder. |
+
+## Rules for your own character
+
+The plugin needs nothing from GASP itself; these are the only assumptions it makes about the pawn:
+
+1. **Skeleton** — the pawn has a skeletal mesh with a head bone (`Head Bone`, default `head`) and a neck bone
+   (`Neck Bone`, default `neck_01`). On an `ACharacter` the character mesh is used; on other pawns (Mover) the
+   first skeletal mesh that has the head bone and an Anim Blueprint.
+2. **View solver chain** — the *First Person View* node's `Chain` lists bones from spine to head, each the direct
+   parent of the next. Default: `spine_03, spine_04, spine_05, neck_01, neck_02, head` (GASP / UE5 mannequins).
+3. **Mesh forward** — the direction the character faces in its reference pose, in mesh space. `+Y` for UE mannequins.
+4. **Strafe variable** — in first person the body must face the view. The component sets a bool variable called
+   `WantsToStrafe` (`Strafe Variable`) on the pawn Blueprint, also when it sits inside a Blueprint struct, and
+   restores it afterwards. If your pawn has no such variable nothing happens; make the pawn face the control
+   rotation yourself (for example *Use Controller Rotation Yaw*), or turn off `Native Turn In Place` to let the
+   component turn the body.
+5. **Aim** — the aim is the controller's control rotation.
+6. **One Anim Blueprint per skeleton** — the generated Anim Blueprint is built for the mesh in
+   *Project Settings > Plugins > Bodycam Kit > Character Mesh*. For another skeleton change that setting and run the
+   console command `BodycamKit.RebuildAssets`, or make your own post process Anim Blueprint
+   (`Input Pose → Bodycam Kit First Person View → Output Pose`) and assign it to the component's
+   `First Person Anim BP`.
+7. **Post process Anim Blueprint** — the component overrides the mesh's post process Anim Blueprint while it is
+   active. The generated one runs the mesh's original post process as a linked graph after the solver, so twist and
+   corrective bones keep working.
+
+## Changing the defaults
+
+The auto attached component uses the native defaults. To change them without touching the pawn:
+
+1. Create a Blueprint with parent class **Bodycam Kit Component** and edit its class defaults.
+2. Pick it in *Project Settings > Plugins > Bodycam Kit > Component Class*.
+
+Or turn off **Auto Attach To Local Player** and add the component to your character Blueprint yourself.
+
+## Using your own input
+
+Set `Handle Input` to false on the component and call from Enhanced Input / Blueprint:
+
+`SetFirstPerson`, `ToggleFirstPerson`, `SetBodycamLook`, `ToggleBodycamLook`, `SetFlashlight`, `ToggleFlashlight`,
+`SetZoom`.
+
+## Hooks for gameplay systems
+
+| Function / event | Use |
+| --- | --- |
+| `AddJolt(Rotator)` | One-off camera kick: damage, recoil, explosions. |
+| `SetExternalFOVOffset(Degrees)` | Extra FOV in first person, e.g. aim down sights. |
+| `SetForceStrafe(bool)` | Keep the body facing the view in third person too, e.g. while a weapon is drawn. |
+| `OnFirstPersonChanged` | Event when the view switches. |
+| `GetFirstPersonAlpha`, `IsFirstPerson`, `GetAimRotation`, `GetBodyMesh` | State for your own logic. |
+| `OnCameraUpdate` (C++) | Fired each camera update on the final pose; update hand-attached objects here. |
+
+## Console
+
+| Command | Effect |
+| --- | --- |
+| `BodycamKit.Enable 0/1` | Remove / add the auto attached bodycam. |
+| `BodycamKit.ForceFirstPerson -1/0/1` | Use the key / force third / force first person. |
+| `BodycamKit.Look -1/0/1` | Use the key / force the bodycam look off / on. |
+| `BodycamKit.HeadLock -1/0/1` | Use the component setting / filtered camera / camera locked to the head. |
+| `BodycamKit.RebuildAssets` (editor) | Build the lens material if missing and rebuild the first person Anim Blueprint. |
+
+## Packaging
+
+The two generated assets are loaded by path, so nothing references them. The asset builder therefore adds their
+folder (`/Game/BodycamKit`) to *Project Settings > Packaging > Additional Asset Directories to Cook*
+(setting: **Add Built Assets To Always Cook**). If you move the assets, update the paths in the plugin settings and
+that list.
+
+## Notes and limits
+
+- Everything is local to the owning player. Nothing is replicated: other players do not see your flashlight, and the
+  head turn of the view solver is only applied on the machine that has the component.
+- In first person the plugin changes two global render values and restores them when leaving first person:
+  the near clip plane (`First Person Near Clip`) and `r.Upscale.Panini.D` (`Fisheye Amount`).
+- In first person the player sees a copy of the body with the neck collapsed (`Hide Neck For Owner`), so the camera
+  never looks into the collar. Meshes attached to the body mesh by your own code (clothing, MetaHuman parts) are not
+  copied; turn the option off if you need them visible to the owner.
+- With `Native Turn In Place` off on a Mover pawn, the component binds the Mover component's
+  *Process Generated Movement* event while in first person.
+- The Mover plugin is marked experimental by Epic.
