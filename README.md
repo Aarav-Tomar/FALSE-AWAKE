@@ -37,7 +37,7 @@ This project is also part of my learning journey for Unreal Engine 5 and I have 
 - Different hold animations based on weapon type
 *(This list will be updated as I learn more and progress)*
 
-## Development Goals
+### Development Goals
 
 - Add basic combat mechanics
 - Add different aiming animations for all guns
