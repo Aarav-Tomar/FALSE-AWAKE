@@ -1,19 +1,20 @@
 # False Awake
 
-FALSE AWAKE is a Third Person Shooter that is part of my learning journey for Unreal Engine 5. It is....a overly ambitious project for someone like me just starting out , however , I am committed to do it and have divided the development into five stages.
+FALSE AWAKE is a Third Person Shooter that is part of my learning journey for Unreal Engine 5. It is....n overly ambitious project for someone like me just starting out , however , I am committed to do it 
 
 ## About the Project
 
 The TPS is about a character waking up in a dream.....or does it? The world is twisted , you don't want to get hurt , but you need to kill and you will.
 
 This project is also part of my learning journey for Unreal Engine 5 and I have divided it into 5 development stages as following :-
-###
 
-**Stage I :**Combat Mechanics (Weapon System)
-**Stage II :**Combat Mechanics (Power System)
-**Stage III :**Environment/World Building 
-**Stage IV :**Implementation of combat in the world with story
-**Stage V :**Polishing phase
+## Stages
+
+**Stage I :** Combat Mechanics (Weapon System)
+**Stage II :** Combat Mechanics (Power System)
+**Stage III :** Environment/World Building 
+**Stage IV :** Implementation of combat in the world with story
+**Stage V :** Polishing phase
 
 ## Development
 
