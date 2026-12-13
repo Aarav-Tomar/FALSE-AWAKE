@@ -23,12 +23,13 @@ This project is also part of my learning journey for Unreal Engine 5.
 - Aiming for Handgun
 - Shooting for Handgun and Automatic Rifle
 - Dynamic shooting sound for both guns as mentioned above(By dynamic , I mean there are different sounds for shooting that are chosen)
+- Different hold animations based on weapon type
 *(This list will be updated as I learn more and progress)*
 
 ## Development Goals
 
-- Implement different animations based on gun equipped(for all guns)
 - Add basic combat mechanics
+- Add different aiming animations for all guns
 
 ## Screenshots(Of current progress)
 
