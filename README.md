@@ -10,11 +10,11 @@ This project is also part of my learning journey for Unreal Engine 5 and I have 
 
 ## Stages
 
-**Stage I :** Combat Mechanics (Weapon System)
-**Stage II :** Combat Mechanics (Power System)
-**Stage III :** Environment/World Building 
-**Stage IV :** Implementation of combat in the world with story
-**Stage V :** Polishing phase
+- **Stage 1:** Weapons and core combat
+- **Stage 2:** Player abilities and powers
+- **Stage 3:** Level design and environments
+- **Stage 4:** Story/Combat integration in the world
+- **Stage 5:** Final polish and bug fixes
 
 ## Development
 
