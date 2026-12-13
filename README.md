@@ -1,6 +1,6 @@
 # False Awake
 
-FALSE AWAKE is a Third Person Shooter that is part of my learning journey for Unreal Engine 5. It is....n overly ambitious project for someone like me just starting out , however , I am committed to do it 
+FALSE AWAKE is a Third Person Shooter that is part of my learning journey for Unreal Engine 5. It is....an overly ambitious project for someone like me just starting out , however , I am committed to do it 
 
 ## About the Project
 
@@ -19,8 +19,11 @@ This project is also part of my learning journey for Unreal Engine 5 and I have 
 ## Development
 
 **Engine :** Unreal Engine 5  
+
 **Language :** Blueprint   
+
 **Project Type :** TPS Shooter/Action/Adventure
+
 **Current Stage :** Stage-I (Combat/Mechanics)
 
 ### Current Features
