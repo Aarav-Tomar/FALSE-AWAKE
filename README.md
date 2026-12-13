@@ -19,7 +19,7 @@ This project is also part of my learning journey for Unreal Engine 5.
 - Player Movement(using GASP from Epic Games themselves)
 - Weapon Pick Up System
 - Dual Wield Pick up system for SMG(s)
-- Different Categories of weapons (Handgun , AR , Shotgun , SMG(s) , Sniper)
+- Different Categories of weapons (Handgun , AR , Shotgun , SMG(s))
 - Aiming for Handgun
 - Shooting for Handgun and Automatic Rifle
 - Dynamic shooting sound for both guns as mentioned above(By dynamic , I mean there are different sounds for shooting that are chosen)
@@ -34,13 +34,23 @@ This project is also part of my learning journey for Unreal Engine 5.
 ## Screenshots(Of current progress)
 
 <img width="1105" height="416" alt="image" src="https://github.com/user-attachments/assets/e02270bc-8473-4e4a-b126-7a95c7431667" />
+
 *Added Weapons*
 <img width="1371" height="502" alt="Screenshot 2026-12-12 194235" src="https://github.com/user-attachments/assets/9a90120b-3ea3-4668-9651-34ac2fa10967" />
+
 *SMG Dual Wield*
 <img width="1370" height="322" alt="image" src="https://github.com/user-attachments/assets/6724581a-bc9d-49aa-aad4-63aeb7598472" />
+
 *Pistol Hold*
-<img width="1372" height="432" alt="image" src="https://github.com/user-attachments/assets/e2622792-2695-4c16-ab39-5b5e1183421f" />
+<img width="1371" height="536" alt="image" src="https://github.com/user-attachments/assets/fbf51268-150f-455e-ba68-a362cc71a9e0" />
+
 *Pistol Aim*
+<img width="1367" height="342" alt="image" src="https://github.com/user-attachments/assets/c2fe5d21-8b64-4fa8-bae7-d151a3067937" />
+
+*Rifle Hold*
+<img width="1370" height="365" alt="image" src="https://github.com/user-attachments/assets/d27a3d4f-f4af-4f13-8c03-e28d7fa580d0" />
+
+*SMG Hold*
 
 ## Controls
 
