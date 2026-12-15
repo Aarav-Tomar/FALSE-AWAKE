@@ -6,7 +6,7 @@ FALSE AWAKE is a Third Person Shooter that is part of my learning journey for Un
 
 <img width="1000" height="350" alt="Logo" src="https://github.com/user-attachments/assets/572bcb4f-fb35-44b8-9e2c-f7ab80e69ba9" />
 
-The TPS is about a character waking up in a dreamy world.........The world is twisted , so are your powers , you don't want to get hurt , and the only way to ensure that is to kill.
+The TPS is about a character waking up in a dreamy world.........Everything here is warped, including your abilities. The dream makes one rule brutally clear: if you don't want to get hurt, you have to kill.
 
 This project is also part of my learning journey for Unreal Engine 5 and I have divided it into 5 development stages as following :-
 
