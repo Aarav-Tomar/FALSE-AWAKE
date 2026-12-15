@@ -35,33 +35,25 @@ This project is also part of my learning journey for Unreal Engine 5 and I have 
 - Shooting for Handgun and Automatic Rifle
 - Dynamic shooting sound for both guns as mentioned above
 - Different hold animations based on weapon type
+- different aiming animations for all guns
+
 *(This list will be updated as I learn more and progress)*
 
 ### Development Goals
 
 - Add basic combat mechanics
-- Add different aiming animations for all guns
+- Add Y-Axis aim movement
+- Rebuild the SMG Dual Wield system(make it cleaner)
 
 ## Screenshots(Of current progress)
 
 <img width="1105" height="416" alt="image" src="https://github.com/user-attachments/assets/e02270bc-8473-4e4a-b126-7a95c7431667" />
 
 *Added Weapons*
-<img width="1371" height="502" alt="Screenshot 2026-12-12 194235" src="https://github.com/user-attachments/assets/9a90120b-3ea3-4668-9651-34ac2fa10967" />
+<img width="1377" height="641" alt="image" src="https://github.com/user-attachments/assets/a03af02a-1c68-4401-b9b4-ece9d1d62589" />
+<img width="1372" height="445" alt="image" src="https://github.com/user-attachments/assets/2d1011d9-f0aa-4502-9dae-e7354455e537" />
 
-*SMG Dual Wield*
-<img width="1370" height="322" alt="image" src="https://github.com/user-attachments/assets/6724581a-bc9d-49aa-aad4-63aeb7598472" />
-
-*Pistol Hold*
-<img width="1371" height="536" alt="image" src="https://github.com/user-attachments/assets/fbf51268-150f-455e-ba68-a362cc71a9e0" />
-
-*Pistol Aim*
-<img width="1367" height="342" alt="image" src="https://github.com/user-attachments/assets/c2fe5d21-8b64-4fa8-bae7-d151a3067937" />
-
-*Rifle Hold*
-<img width="1370" height="365" alt="image" src="https://github.com/user-attachments/assets/d27a3d4f-f4af-4f13-8c03-e28d7fa580d0" />
-
-*SMG Hold*
+*shooting/aim for dual SMG(s)/Assult Rifle*
 
 ## Controls
 
@@ -69,7 +61,7 @@ This project is also part of my learning journey for Unreal Engine 5 and I have 
 2. Mouse for looking
 3. F to pick up weapons/Drop them
 4. RMB for Aiming
-5. LMB for shooting
+5. LMB for shooting(shooting only works when Aiming , for future melee attack implementation)
 
 ## Credits
 
