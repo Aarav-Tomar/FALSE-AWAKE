@@ -46,6 +46,10 @@ This project is also part of my learning journey for Unreal Engine 5 and I have 
 - Add basic combat mechanics
 - Add Y-Axis aim movement
 
+## Dev timelapses 
+
+https://lapse.hackclub.com/user/@tomar_aarav8780
+
 ## Screenshots(Of current progress)
 
 <img width="1105" height="416" alt="image" src="https://github.com/user-attachments/assets/e02270bc-8473-4e4a-b126-7a95c7431667" />
