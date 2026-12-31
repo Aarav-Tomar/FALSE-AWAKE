@@ -70,6 +70,10 @@ https://lapse.hackclub.com/user/@tomar_aarav8780
 
 ## Credits
 
-Developed by Aarav Tomar, me , using Epic Game's Game Animation Sample Project as a starting base and some free Fab packs I will be mentioning here for credits soon
+Developed by Aarav Tomar, me , using Epic Game's Game Animation Sample Project as a starting base and some free Fab packs as follow :-
+
+Ammo set - Guy in a Poncho
+FPS Weapon Bundle - Deadghost Interactive
+Free Weapon Sound effect - SoundLab1
 
 *This project is a work in progress. Development and documentation are ongoing.*
