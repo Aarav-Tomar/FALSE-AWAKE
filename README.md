@@ -34,16 +34,18 @@ This project is also part of my learning journey for Unreal Engine 5 and I have 
 - Dual Wield Pick up system for SMG(s)
 - Different Categories of weapons (Handgun , AR , Shotgun , SMG(s))
 - Aiming for Handgun
-- Shooting for Handgun and Automatic Rifle
+- Shooting for all guns
 - Dynamic shooting sound for both guns as mentioned above
 - Different hold animations based on weapon type
 - different aiming animations for all guns
+- Shell Ejection for AR and Handgun (with physics :D)
 
 *(This list will be updated as I learn more and progress)*
 
 ### Development Goals
 
 - Add Y-Axis aim movement
+- Muzzle Effects
 - Add basic combat mechanics
 - Procedural Recoil
 
