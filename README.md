@@ -43,8 +43,9 @@ This project is also part of my learning journey for Unreal Engine 5 and I have 
 
 ### Development Goals
 
-- Add basic combat mechanics
 - Add Y-Axis aim movement
+- Add basic combat mechanics
+- Procedural Recoil
 
 ## Dev timelapses 
 
